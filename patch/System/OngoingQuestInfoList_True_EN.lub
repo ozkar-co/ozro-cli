@@ -62400,4 +62400,11 @@ QuestInfoList = {
 		},
 		Summary = ""
 	},
+	[70402] = {
+		Title = "Pastel de fresas de Payon",
+		Description = {
+			"Mirei, en la aldea de arqueros de Payon, quiere un pastel gigante. Caza 100 Spore, 100 Boa y 100 Yoyo, y llévale 1000 Strawberry."
+		},
+		Summary = "Vuelve con Mirei"
+	},
 }
