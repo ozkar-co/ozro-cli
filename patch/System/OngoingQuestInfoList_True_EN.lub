@@ -62407,4 +62407,11 @@ QuestInfoList = {
 		},
 		Summary = "Vuelve con Mirei"
 	},
+	[70403] = {
+		Title = "Madera para el barco",
+		Description = {
+			"Los sauces de la isla sueltan madera. Lleva 10 al marinero, junto al casco del suroeste."
+		},
+		Summary = "Habla con el marinero"
+	},
 }
