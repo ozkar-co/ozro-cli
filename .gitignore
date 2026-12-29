@@ -1,0 +1,11 @@
+custom/_ref/
+tmp/
+__pycache__/
+
+dist/*.zip
+
+# Intentos fallidos de actualización; no versionar
+patch2/
+patch3/
+
+.tmp/

@@ -1,0 +1,37 @@
+name: Release patch
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'patch/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Zip patch
+        run: |
+          (cd patch && zip -r ../patch.zip .)
+          ls -lh patch.zip
+
+      - name: Publish rolling release
+        uses: ncipollo/release-action@v1
+        with:
+          tag: patch
+          name: Patch OzRo
+          body: |
+            Último patch de cliente OzRo.
+            Commit: `${{ github.sha }}`
+          artifacts: patch.zip
+          allowUpdates: true
+          replacesArtifacts: true
+          makeLatest: true
+          omitBodyDuringUpdate: false
