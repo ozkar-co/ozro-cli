@@ -62403,7 +62403,7 @@ QuestInfoList = {
 	[70402] = {
 		Title = "Pastel de fresas de Payon",
 		Description = {
-			"Mirei, en la aldea de arqueros de Payon, quiere un pastel gigante. Caza 100 Spore, 100 Boa y 100 Yoyo, y llévale 1000 Strawberry."
+			"Mirei, en la aldea de arqueros de Payon, quiere un pastel gigante. Caza 100 Spore, 100 Boa y 100 Yoyo, y llévale 1000 Strawberry y una Caja de Azúcar. Bartolomeo vende el azúcar en el puerto de Alberta."
 		},
 		Summary = "Vuelve con Mirei"
 	},
@@ -62413,5 +62413,12 @@ QuestInfoList = {
 			"Los sauces de la isla sueltan madera. Lleva 10 al marinero, junto al casco del suroeste."
 		},
 		Summary = "Habla con el marinero"
+	},
+	[70404] = {
+		Title = "Azúcar para la limonada",
+		Description = {
+			"Lorenzo, en Comodo, necesita una Caja de Azúcar para preparar limonada. Cómprasela a Bartolomeo en el puerto de Alberta."
+		},
+		Summary = "Vuelve con Lorenzo"
 	},
 }

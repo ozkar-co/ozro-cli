@@ -551,7 +551,7 @@ tbl = {
 			"________________________",
 			"^0000CCType:^000000 Restorative",
 			"^0000CCHeal:^000000 15 ~ 25 SP",
-			"^0000CCWeight:^000000 4"
+			"^0000CCWeight:^000000 2"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -435900,6 +435900,10 @@ tbl = {
 			"________________________",
 			"^0000CCPeso:^000000 1"
 		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[35016] = {
 		unidentifiedDisplayName = "Fragmento Carmesí",
 		unidentifiedResourceName = "½ºÄ®·¿Æ÷ÀÎÆ®",
@@ -435921,6 +435925,42 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[35017] = {
+		unidentifiedDisplayName = "Limonada",
+		unidentifiedResourceName = "ozro_lemonade",
+		unidentifiedDescriptionName = {
+			"Limonada fresca preparada en Comodo.",
+			"Recupera 25 ~ 35 de SP.",
+			"________________________",
+			"^0000CCPeso:^000000 2",
+		},
+		identifiedDisplayName = "Limonada",
+		identifiedResourceName = "ozro_lemonade",
+		identifiedDescriptionName = {
+			"Limonada fresca preparada en Comodo.",
+			"Recupera 25 ~ 35 de SP.",
+			"________________________",
+			"^0000CCPeso:^000000 2",
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[35018] = {
+		unidentifiedDisplayName = "Caja de Azúcar",
+		unidentifiedResourceName = "»óÀÎÀüÁ÷»óÀÚ",
+		unidentifiedDescriptionName = {
+			"Una caja de azúcar traída desde islas lejanas.",
+			"________________________",
+			"^0000CCPeso:^000000 50",
+		},
+		identifiedDisplayName = "Caja de Azúcar",
+		identifiedResourceName = "»óÀÎÀüÁ÷»óÀÚ",
+		identifiedDescriptionName = {
+			"Una caja de azúcar traída desde islas lejanas.",
+			"________________________",
+			"^0000CCPeso:^000000 50",
+		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
