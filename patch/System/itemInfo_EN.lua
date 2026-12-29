@@ -435900,6 +435900,27 @@ tbl = {
 			"________________________",
 			"^0000CCPeso:^000000 1"
 		},
+	[35016] = {
+		unidentifiedDisplayName = "Fragmento Carmesí",
+		unidentifiedResourceName = "½ºÄ®·¿Æ÷ÀÎÆ®",
+		unidentifiedDescriptionName = {
+			"Trozo de un arma Crimson rota.",
+			"Todavía conserva un leve resplandor rojo.",
+			"________________________",
+			"^0000CCPeso:^000000 1",
+		},
+		identifiedDisplayName = "Fragmento Carmesí",
+		identifiedResourceName = "½ºÄ®·¿Æ÷ÀÎÆ®",
+		identifiedDescriptionName = {
+			"Trozo de un arma Crimson rota.",
+			"Todavía conserva un leve resplandor rojo.",
+			"________________________",
+			"^0000CCPeso:^000000 1",
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
