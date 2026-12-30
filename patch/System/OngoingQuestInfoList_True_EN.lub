@@ -62422,9 +62422,9 @@ QuestInfoList = {
 		Summary = "Vuelve con Lorenzo"
 	},
 	[70405] = {
-		Title = "Pacto de la rama sangrienta",
+		Title = "Prueba del Custodio de ramas",
 		Description = {
-			"El Custodio de ramas, en Niflheim, pide 3 Almas de MVP para abrir el pacto. Después puede despertar una Bloody Branch con 2 Elder Branch, 50 Dead Branch, 10 Animal Gore y 1 Gold. El éxito es del 70%."
+			"En Niflheim, el Custodio de ramas pide 3 Almas de MVP como prueba de fuerza. Las Dead Branch son astillas caídas de las raíces de Yggdrasil. Después puede preparar una Bloody Branch con 2 Elder Branch, 50 Dead Branch, 10 Animal Gore y 1 Gold. El éxito es del 70%."
 		},
 		Summary = "Vuelve con el Custodio"
 	},
