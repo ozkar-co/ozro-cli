@@ -5023,7 +5023,6 @@ SKILL_INFO_LIST = {
 		"ALL_BUYING_STORE",
 		SkillName = "Buying Store",
 		MaxLv = 1,
-		Type = "Quest",
 		SpAmount = { 30 },
 		bSeperateLv = false,
 		AttackRange = { 1 },

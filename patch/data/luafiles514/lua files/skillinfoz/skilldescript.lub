@@ -8568,9 +8568,10 @@ SKILL_DESCRIPT = {
 		"Tipo: ^339966Activa^000000",
 		"Clase: ^339900Apoyo^000000",
 		"Objetivo: ^6666CCLanzador^000000",
-		"Descripción: ^777777Gasta 30 ^CC6600SP^777777 y 1 ^990099Buy Market Permit^777777.",
+		"Descripción: ^777777Gasta 30 ^CC6600SP^777777 y 1 ^990099Bulk Buyer Shop License^777777.",
 		"Abre una tienda para comprar ítems a otros jugadores.",
-		"Hasta 5 tipos de ítem a la vez.^000000"
+		"Hasta 5 tipos de ítem. Debes tener al menos 1 de cada",
+		"ítem que quieras comprar. Las licencias las vende Hugh.^000000"
 	},
 	[SKID.ALL_GUARDIAN_RECALL] = {
 		"Call of Guardian",

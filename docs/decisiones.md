@@ -49,7 +49,7 @@ Cambios aplicados: `CG_SPECIALSINGER` en lugar de `CG_LONGINGFREEDOM`; fuera `CR
 
 Diferencias intencionales:
 
-- `ALL_BUYING_STORE` y `MC_CARTDECORATE` no están en el árbol de Super Novice: son de quest y solo las reciben los Merchant.
+- `ALL_BUYING_STORE` es aprendible (Merchant y Super Novice). `MC_CARTDECORATE` no está en el árbol de Super Novice: es de quest y solo la reciben los Merchant.
 - Las skills de boda y familia (`WE_*`) no van en el árbol.
 - `BA_FROSTJOKE` y `BA_FROSTJOKER` son la misma skill (318). Comparar siempre por id.
 
